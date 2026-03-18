@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoTrend. Consumo consciente</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+
+    <!-- HEADER -->
+    <header class="cabecalho">
+      <div class="cabecalho-interno">
+        <a href="#" class="logo">
+          <i class="fa-brands fa-envira"></i>
+          <span class="logo-texto">EcoTrend</span>
+        </a>
+
+        <div class="busca">
+          <i class="fa-brands fa-sistrix"></i>
+          <input
+            id="campo-busca"
+            type="text"
+            placeholder="Buscar produtos"
+            autocomplete="off"
+          />
+        </div>
+
+        <button id="btn-carrinho" class="btn-carrinho" aria-label="Abrir carrinho">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="contador-carrinho" class="contador-carrinho" style="display: none">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="primeiro-layout">
+      <div class="primeiro-bg"></div>
+      <div class="primeiro-conteudo">
+        <h1 id="titulo">Consuma<br /><em>com consciência.</em></h1>
+        <p class="primeiro-sub">Produtos que cuidam do planeta.</p>
+        <a href="#produtos" class="botao">Explorar produtos</a>
+      </div>
+    </section>
+
+    <!-- FILTROS -->
+    <section class="secao-filtros" id="produtos">
+      <div class="filtros-interno">
+        <div class="categorias-filtro">
+          <button class="btn-filtro active" data-categoria="all">Todos</button>
+          <button class="btn-filtro" data-categoria="moda">Roupas</button>
+          <button class="btn-filtro" data-categoria="beleza">Beleza</button>
+          <button class="btn-filtro" data-categoria="casa">Casa</button>
+          <button class="btn-filtro" data-categoria="tecnologia">Tech</button>
+        </div>
+
+        <span id="contagem-produtos" class="contagem-produtos">12 produtos encontrados</span>
+      </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <main class="secao-produtos">
+      <div id="grade-produtos" class="grade-produtos"></div>
+
+      <div id="estado-vazio" class="estado-vazio" style="display: none">
+        <p>Nenhum produto encontrado.</p>
+        <button onclick="document.querySelector('.btn-filtro[data-categoria=all]').click()">
+          Ver todos os produtos
+        </button>
+      </div>
+    </main>
+
+    <!-- SIDEBAR CARRINHO -->
+    <div id="fundo-carrinho" class="fundo-carrinho"></div>
+
+    <aside id="painel-carrinho" class="painel-carrinho">
+      <div class="cabecalho-carrinho">
+        <h2>Seu Carrinho</h2>
+        <button id="fechar-carrinho" class="fechar-carrinho">✕</button>
+      </div>
+
+      <div id="carrinho-vazio" class="carrinho-vazio">
+        <p>Seu carrinho está vazio.</p>
+      </div>
+
+      <ul id="itens-carrinho" class="itens-carrinho"></ul>
+
+      <div id="rodape-carrinho" class="rodape-carrinho" style="display: none">
+        <div class="linha-total">
+          <span>Total</span>
+          <strong id="total-carrinho">R$ 0,00</strong>
+        </div>
+        <button id="btn-finalizar" class="btn-finalizar">Finalizar Compra</button>
+        <button id="btn-limpar-carrinho" class="btn-limpar-carrinho">Limpar carrinho</button>
+      </div>
+    </aside>
+
+  
+    <div id="area-toast" class="area-toast"></div>
+
+    <!-- FOOTER -->
+    <footer class="rodape">
+      <div class="rodape-interno">
+        <div class="rodape-marca">
+          <span>EcoTrend</span>
+          <p>Produtos que cuidam do planeta.</p>
+        </div>
+        <div class="rodape-links">
+          <span>Saiba mais</span>
+          <span>Fale conosco</span>
+          <span>Nossas lojas</span>
+        </div>
+        <p class="rodape-copy">© 2025 EcoTrend.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

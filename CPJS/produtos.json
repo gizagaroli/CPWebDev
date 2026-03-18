@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Ecobag",
+    "category": "moda",
+    "price": 89.9,
+    "image": "https://plus.unsplash.com/premium_photo-1681498856888-2f3552c0b189?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Feita com algodão reciclado, estampa produzida por artistas independentes.",
+    "badge": "Reciclado",
+    "rating": 4.8,
+    "reviews": 124
+  },
+  {
+    "id": 2,
+    "name": "Escova de Dentes de Bambu",
+    "category": "beleza",
+    "price": 29.90,
+    "image": "https://plus.unsplash.com/premium_photo-1664007755648-579d4f9dfe39?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Escova sustentável feita com cabo de bambu biodegradável. Uma alternativa ecológica às escovas de plástico tradicionais.",
+    "badge": "Natural",
+    "rating": 4.9,
+    "reviews": 89
+  },
+  {
+    "id": 3,
+    "name": "Sabonete artesanal natural",
+    "category": "beleza",
+    "price": 24.9,
+    "image": "https://plus.unsplash.com/premium_photo-1726704145060-581a5a137afc?q=80&w=1142&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Sabonete produzido artesanalmente com ingredientes naturais e menos embalagem. Limpeza suave para a pele e menor impacto ambiental.",
+    "badge": "Zero Plástico",
+    "rating": 4.7,
+    "reviews": 312
+  },
+  {
+    "id": 4,
+    "name": "Capa de notebook com tecido reciclado",
+    "category": "tecnologia",
+    "price": 110.9,
+    "image": "https://images.unsplash.com/photo-1613896640137-bb5b31496315?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Proteção para notebook feita com tecido reciclado, unindo estilo, proteção e sustentabilidade.",
+    "badge": "Reciclado",
+    "rating": 4.6,
+    "reviews": 67
+  },
+  {
+    "id": 5,
+    "name": "Meias de algodão reciclado",
+    "category": "moda",
+    "price": 49.9,
+    "image": "https://images.unsplash.com/photo-1613151848917-80e67f421fff?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Meias produzidas com fibras recicladas, oferecendo conforto enquanto reduzem o desperdício têxtil.",
+    "badge": "Reciclado",
+    "rating": 4.8,
+    "reviews": 203
+  },
+  {
+    "id": 6,
+    "name": "Kit Shampoo Sólido",
+    "category": "beleza",
+    "price": 59.9,
+    "image": "https://plus.unsplash.com/premium_photo-1661329883197-26f12a436ac7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Shampoo e condicionador sólidos com óleos essenciais. 300 lavagens.",
+    "badge": "Sem Embalagem",
+    "rating": 4.5,
+    "reviews": 156
+  },
+  {
+    "id": 7,
+    "name": "Conjunto de Bambu para Limpeza",
+    "category": "casa",
+    "price": 89.9,
+    "image": "https://plus.unsplash.com/premium_photo-1661320959699-fed526e1461e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Kit com escovas em diferentes formatos, esponja. Ganhe de brinde um spray de limpeza universal",
+    "badge": "Sustentável",
+    "rating": 4.7,
+    "reviews": 98
+  },
+  {
+    "id": 8,
+    "name": "Tomada inteligente de economia de energia",
+    "category": "tecnologia",
+    "price": 119.9,
+    "image": "https://plus.unsplash.com/premium_photo-1729574957044-c11ec3e0074e?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Tomada que monitora e controla o consumo elétrico de aparelhos, ajudando a reduzir desperdício de energia em casa.",
+    "badge": "Energia Limpa",
+    "rating": 4.4,
+    "reviews": 45
+  },
+  {
+    "id": 9,
+    "name": "Camiseta de algodão orgânico",
+    "category": "moda",
+    "price": 89.9,
+    "image": "https://images.unsplash.com/photo-1671438118097-479e63198629?q=80&w=877&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Camiseta feita com algodão cultivado de forma natural, sem pesticidas agressivos. Confortável para a pele e melhor para o planeta..",
+    "badge": "Orgânico",
+    "rating": 4.9,
+    "reviews": 178
+  },
+  {
+    "id": 10,
+    "name": "Protetor solar sustentável",
+    "category": "beleza",
+    "price": 94.9,
+    "image": "https://plus.unsplash.com/premium_photo-1661331698176-4c5fd11ebf23?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Protetor solar FPS 50 feito com ingredientes que respeitam a pele e o meio ambiente. Possui embalagem reciclável e fórmula pensada para reduzir impactos na natureza. Ideal para proteger a pele de forma mais consciente..",
+    "badge": "Zero Plástico",
+    "rating": 4.8,
+    "reviews": 234
+  },
+  {
+    "id": 11,
+    "name": "Bolsa reutilizáveis para frutas e legumes",
+    "category": "casa",
+    "price": 62.9,
+    "image": "https://plus.unsplash.com/premium_photo-1664007654187-3fca1256d795?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Sacolas de fio de linho para compras no mercado, substituindo sacos plásticos descartáveis.",
+    "badge": "Linho Puro",
+    "rating": 4.6,
+    "reviews": 71
+  },
+  {
+    "id": 12,
+    "name": "Luminária LED com sensor",
+    "category": "tecnologia",
+    "price": 173.9,
+    "image": "https://images.unsplash.com/photo-1659191964293-980d72251442?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Luminária que desliga quando não detecta movimento, economizando energia.",
+    "badge": "Energia Limpa",
+    "rating": 4.7,
+    "reviews": 39
+  }
+]
